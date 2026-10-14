@@ -1,10 +1,10 @@
 <div align="center">
 
-<!-- Animated header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Himanshu%20Sharma&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Building%20products%20that%20solve%20real%20problems&descSize=16&descAlignY=52&descColor=fff" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:F38020,100:0D1117&height=180&section=header&text=Himanshu%20Sharma&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=32&desc=AI-led%20engineering%20for%20real-world%20problems&descSize=16&descAlignY=54&descColor=FFFFFF" width="100%" alt="Himanshu Sharma" />
 
-<!-- Typing SVG -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=6C5CE7&center=true&vCenter=true&random=false&width=600&lines=Full+Stack+Engineer+%F0%9F%92%BB;Founder+%40+OyeNino+%F0%9F%9A%80;Building+Veyra+%E2%80%94+AI+Lead+Assistant+%F0%9F%A4%96;Go+%7C+React+%7C+TypeScript+%7C+PostgreSQL" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=F38020&center=true&vCenter=true&random=false&width=750&lines=AI-Led+Engineer+%7C+Principal+Frontend+Engineer;Founder+%40+NinoForge;Building+Seasonal+Hire+for+European+communities;Building+Veyra+%E2%80%94+AI+Lead+Assistant;React+%7C+TypeScript+%7C+Go+%7C+PostgreSQL" alt="Professional interests and projects" /></a>
+
+**[NinoForge](https://ninoforge.com)** · **[Seasonal Hire](https://ninoforge.com/seasonal-hire/how-it-works/)** · **[Veyra](https://theveyra.app)** · **[LinkedIn](https://www.linkedin.com/in/hmnshu-shrma)**
 
 </div>
 
@@ -12,49 +12,96 @@
 
 ### `> whoami`
 
-```js
+```ts
 const himanshu = {
-    role: "Full Stack Engineer & Founder",
-    company: "OyeNino",
-    building: "Veyra — AI-powered lead assistant for Indian SMBs",
-    code: ["Go", "JavaScript", "TypeScript", "React", "Angular"],
-    infrastructure: ["AWS EC2", "Docker", "GitHub Actions", "Cloudflare"],
-    databases: ["PostgreSQL", "MongoDB"],
-    apis: ["Google Sheets", "Google Calendar", "Gmail", "Razorpay", "Anthropic Claude"],
-    currentFocus: "Shipping products, not just features",
+  role: "AI-Led Engineer | Principal Frontend Engineer",
+  approach: "AI-assisted product engineering with human-led architecture, review, and ownership",
+  founder: "NinoForge",
+  building: [
+    "NinoForge — software solutions and digital products",
+    "Seasonal Hire — connecting students and local employers",
+    "Veyra — AI-powered lead assistant",
+  ],
+  languages: ["TypeScript", "JavaScript", "Go"],
+  frontend: ["React", "Angular", "Astro"],
+  backend: ["Node.js", "Cloudflare Workers", "Go"],
+  data: ["PostgreSQL", "MongoDB"],
+  focus: "AI-led execution. Engineering-led judgment. Real-world impact.",
 };
 ```
 
 ---
 
-### `> what I'm building`
+### `> products I'm building`
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### <img src="https://img.shields.io/badge/LIVE-00C853?style=flat-square" /> Veyra — AI Lead Assistant
-> Chat with an AI in Hinglish to record leads. Auto-syncs to Google Sheets + Calendar.
+#### <img src="https://img.shields.io/badge/LIVE%20WEBSITE-16A34A?style=flat-square" alt="Live website" /> NinoForge
 
-**Stack**: `Go` `React` `PostgreSQL` `Claude AI` `Razorpay`
+**AI-led product engineering, automation, and software for real-world business needs.**
 
-- AI chat in English, Hindi, Hinglish
-- Auto-sync leads to Google Sheets
-- Follow-up reminders via Calendar + Email
-- AI-generated reports & charts
-- WhatsApp pitch generation
+NinoForge combines AI-assisted development with hands-on engineering, architecture, testing, and product delivery—from web applications to process automation.
 
-<a href="https://theveyra.app"><img src="https://img.shields.io/badge/Try%20Veyra-6C5CE7?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJ3aGl0ZSI+PHBhdGggZD0iTTEyIDJDNi40OCAyIDIgNi40OCAyIDEyczQuNDggMTAgMTAgMTAgMTAtNC40OCAxMC0xMFMxNy41MiAyIDEyIDJ6bTEgMTVoLTJ2LTZoMnY2em0wLThoLTJWN2gydjJ6Ii8+PC9zdmc+&logoColor=white" /></a>
+**Stack:** `Astro` `React` `TypeScript` `Cloudflare` `PostgreSQL`
+
+- AI-led product development with engineering review and accountability
+- Custom software solutions and system architecture
+- Business process automation
+- Public guides and resources for job seekers and employers
+- Building a Europe-first local hiring initiative
+
+**[Explore NinoForge →](https://ninoforge.com/)**
 
 </td>
 <td width="50%" valign="top">
 
-#### <img src="https://img.shields.io/badge/WIP-FFB300?style=flat-square" /> OyeNino
-> Digital agency building web solutions for small businesses.
+#### <img src="https://img.shields.io/badge/PILOT%20IN%20PROGRESS-F59E0B?style=flat-square" alt="Pilot in progress" /> Seasonal Hire
 
-**Stack**: `HTML` `CSS` `JavaScript`
+**Helping students discover opportunities and local businesses connect with potential workers.**
 
-<a href="https://oyenino.com"><img src="https://img.shields.io/badge/Visit-1a1b2e?style=for-the-badge" /></a>
+A NinoForge initiative focused on student, part-time, and seasonal employment, starting with Europe.
+
+**Stack:** `Astro` `React` `Cloudflare Workers` `Neon PostgreSQL`
+
+- Student and employer discovery resources
+- Professional profiles and portfolios
+- Local-business invitation initiative
+- Germany marketplace pilot in preparation
+
+**[How Seasonal Hire works →](https://ninoforge.com/seasonal-hire/how-it-works/)**  
+**[Invite a local business →](https://ninoforge.com/seasonal-hire/invite-employer/)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### <img src="https://img.shields.io/badge/PRODUCT-6C5CE7?style=flat-square" alt="Product" /> Veyra — AI Lead Assistant
+
+AI-assisted lead capture and follow-up workflows for small businesses.
+
+**Stack:** `Go` `React` `PostgreSQL` `Claude AI` `Razorpay`
+
+- English, Hindi, and Hinglish lead capture
+- Google Sheets and Calendar integrations
+- Follow-up workflows and reporting
+
+**[Explore Veyra →](https://theveyra.app)**
+
+</td>
+<td width="50%" valign="top">
+
+#### <img src="https://img.shields.io/badge/CREATOR%20PROJECT-64748B?style=flat-square" alt="Creator project" /> OyeNino
+
+Developer education, practical technology content, and conversations about building with AI.
+
+- Real-world development tutorials
+- Developer tools and AI workflows
+- Learning, building, and sharing in public
+
+**[YouTube →](https://www.youtube.com/@oye_nino)**
 
 </td>
 </tr>
@@ -62,51 +109,60 @@ const himanshu = {
 
 ---
 
+### `> why Seasonal Hire?`
+
+A student looking for work and a neighborhood business looking for help should be able to find each other without unnecessary friction.
+
+Through **Seasonal Hire**, I'm exploring a community-driven approach: useful job-search guidance, professional profiles, and student-led introductions to local businesses. The goal is to make genuine opportunities easier to discover while giving employers a simpler way to connect with candidates.
+
+**Current status:** Public information pages are live; marketplace rollout is being prepared as a controlled European pilot. Features may be unavailable until their country launch is approved.
+
+---
+
+### `> how I build`
+
+**AI-led engineer** means using AI throughout the software delivery lifecycle—research, prototyping, implementation, testing, and documentation—while retaining responsibility for architecture, security, code quality, and production decisions.
+
+I build with AI as an accelerator, not a substitute for engineering judgment.
+
+---
+
 ### `> tech stack`
 
 <div align="center">
 
-**Languages**
+**Languages & Frontend**
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-**Frontend**
-
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
 
-**Backend & Database**
+**Backend, Data & Infrastructure**
 
-![Fiber](https://img.shields.io/badge/Fiber-00ACD7?style=for-the-badge&logo=go&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-**DevOps & Tools**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-web-services&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 </div>
 
 ---
 
-### `> stats`
+### `> GitHub activity`
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=hmnshushrma-codes&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6C5CE7&icon_color=6C5CE7&text_color=c9d1d9" height="165" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=hmnshushrma-codes&theme=tokyonight&hide_border=true&background=0d1117&ring=6C5CE7&fire=6C5CE7&currStreakLabel=6C5CE7" height="165" />
-</div>
 
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hmnshushrma-codes&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6C5CE7&text_color=c9d1d9&langs_count=8" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=hmnshushrma-codes&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F38020&icon_color=F38020&text_color=C9D1D9" height="165" alt="GitHub stats" />
+<img src="https://streak-stats.demolab.com/?user=hmnshushrma-codes&theme=tokyonight&hide_border=true&background=0D1117&ring=F38020&fire=F38020&currStreakLabel=F38020" height="165" alt="GitHub streak" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hmnshushrma-codes&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F38020&text_color=C9D1D9&langs_count=8" height="165" alt="Top languages" />
+
 </div>
 
 ---
@@ -115,10 +171,10 @@ const himanshu = {
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/hmnshu-shrma"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://instagram.com/oye.nino"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="https://oyenino.com"><img src="https://img.shields.io/badge/Website-1a1b2e?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
-<a href="https://theveyra.app"><img src="https://img.shields.io/badge/Veyra-6C5CE7?style=for-the-badge" /></a>
+<a href="https://www.linkedin.com/in/hmnshu-shrma"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://instagram.com/oye.nino"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://ninoforge.com"><img src="https://img.shields.io/badge/NinoForge-F38020?style=for-the-badge&logoColor=white" alt="NinoForge" /></a>
+<a href="https://theveyra.app"><img src="https://img.shields.io/badge/Veyra-6C5CE7?style=for-the-badge" alt="Veyra" /></a>
 
 </div>
 
@@ -126,10 +182,10 @@ const himanshu = {
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=hmnshushrma-codes&color=6C5CE7&style=flat-square&label=Profile+Views" />
+<img src="https://komarev.com/ghpvc/?username=hmnshushrma-codes&color=F38020&style=flat-square&label=Profile+Views" alt="Profile views" />
 
-*"Build things people actually need. Ship fast. Iterate faster."*
+*Build things people actually need. Ship fast. Iterate faster.*
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:F38020,100:0D1117&height=100&section=footer" width="100%" alt="Footer" />
