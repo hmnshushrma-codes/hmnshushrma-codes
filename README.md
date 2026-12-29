@@ -105,6 +105,27 @@ Developer education, practical technology content, and conversations about build
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+#### <img src="https://img.shields.io/badge/OPEN%20SOURCE-3346C4?style=flat-square" alt="Open source" /> Valkyrie — Declutter folders, safely
+
+**Sorts messy folders into tidy ones, without the fear of losing anything.**
+
+Built for my own creator workflow: Downloads, camera cards and old backups sorted by type and date. You see the full plan first, nothing is overwritten, every copy is checked, and it remembers where each file went. Runs only on your computer.
+
+**Stack:** `Go` `React` `TypeScript` `SQLite` `GitHub Actions`
+
+- About 200 file types in 15 categories, recognised even without an extension
+- Review every file before anything is copied, and undo any run
+- SHA-256 verified copies that resume after interruptions
+- Linux, macOS and Windows, with reproducible release builds
+
+**[Project page →](https://hmnshushrma-codes.github.io/valkyrie/)**  
+**[Source code →](https://github.com/hmnshushrma-codes/valkyrie)**
+
+</td>
+</tr>
 </table>
 
 ---
